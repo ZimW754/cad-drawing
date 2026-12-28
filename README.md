@@ -2,6 +2,12 @@
 
 本仓库是 [`SKILL.md`](SKILL.md) 的配套资源：一套可在任意工作区复用的 CAD 制图、预览与格式转换脚本，支持 DXF/DWG 读写、真实 CAD 预览（深色底）、DXF↔DWG 转换、中文与 SHX 字体映射。
 
+## 获取
+
+```bash
+git clone https://github.com/ZimW754/cad-drawing.git
+```
+
 ## 目录结构
 
 ```
